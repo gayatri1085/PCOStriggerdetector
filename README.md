@@ -202,40 +202,6 @@ keytool -genkey -v -keystore ~/key.jks -keyalg RSA -keysize 2048 -validity 10000
 flutter build appbundle --release
 ```
 
-5. **Upload to Google Play Console:**
-   - Create new app
-   - Upload AAB file
-   - Add screenshots, description, privacy policy
-   - Submit for review
-
-## Publishing to Apple App Store
-
-1. **Create Apple Developer Account** ($99/year)
-2. **Create App ID** in Apple Developer Portal
-3. **Create certificates and provisioning profiles**
-4. **Build for iOS:**
-```bash
-flutter build ipa --release
-```
-
-5. **Upload using Transporter app or Xcode**
-
-## Privacy & Data Security
-
-✅ **Local-First Architecture**
-- All health data stored locally on device using Hive
-- No cloud sync by default (privacy-focused)
-- No personal data leaves device unless user explicitly enables it
-
-✅ **Encryption-Ready**
-- Can add device encryption without code changes
-- Supports encrypted Hive boxes for sensitive data
-
-✅ **HIPAA Considerations**
-- Not a medical device replacement
-- Educational tool for personal health tracking
-- Always consult healthcare providers for medical advice
-
 ## Troubleshooting
 
 ### "flutter: command not found"
