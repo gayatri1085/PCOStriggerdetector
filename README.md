@@ -251,12 +251,6 @@ We welcome contributions! To contribute:
 
 MIT License - See LICENSE file for details
 
-## Support & Feedback
-
-- **Issues:** Report bugs on GitHub Issues
-- **Feature Requests:** Discussions tab
-- **Email:** support@pcosinsightai.com
-
 ## Disclaimer
 
 ⚠️ **Not a Medical Device**
